@@ -162,7 +162,6 @@ tooltip label {
 #mpris,
 
 
-
 #clock {
     font-family: MesloLGM Nerd Font Mono;
     /*font-family: Noto Sans CJK;*/
@@ -215,6 +214,18 @@ tooltip label {
 
 #battery.unknown {
 
+}
+
+#bluetooth.connected {
+  color: @good;
+}
+
+#bluetooth.on {
+  color: @ok;
+}
+
+#bluetooth.disabled {
+  color: @error;
 }
 /* bar specific overrides */
 

@@ -3,3 +3,10 @@
 <* for name, value in colors *>
     @define-color {{name}} {{value.default.hex}};
 <* endfor *>
+
+
+/* Status markers, static colours */
+@define-color good {{ colors.on_surface.default.rgba | to_color | set_red: 20 | set_blue: 30  }};
+@define-color bad {{ "#000000" | to_color | set_red: 227 }};
+@define-color ok {{ "#000000" | to_color | set_blue: 227 }};
+

@@ -29,6 +29,7 @@
     "tray",
     //"custom/notification",
     "network",
+    "bluetooth",
     "custom/brightness",
     "battery",
     "custom/power"
