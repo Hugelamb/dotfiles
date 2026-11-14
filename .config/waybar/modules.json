@@ -42,7 +42,8 @@
     "bluetooth": {
       "format": " {status}",
       "format-connected": " {num_connections}",
-      "format-disabled":"" 
+      "format-disabled":"",
+      "on-click": "blueman-manager" 
     },
     "battery": {
         "interval": 60,
