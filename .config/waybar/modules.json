@@ -120,10 +120,11 @@
           "phone": "",
           "portable": "",
           "car": "",
-          "default": ["", "", ""],
+          //"default": ["off", "low", "high"],
+          "default": ["󰕿", "󰖀", "󰕾"],
           "muted": "󰝟"
         },
-        "on-click": "flatpak run com.saivert.pwvucontrol",
+        "on-click": "pavucontrol",
       //"on-click": "hyprctl dispatch exec \"[float; move onscreen 100% 38]\" \"flatpak run com.saivert.pwvucontrol\"" // Double escape, to pass a single \ to the dispatcher, rather than it being interpreted as a special escape sequence by the waybar program when the configuration is being read.
     },
     // mpris not used, use custom/player instead

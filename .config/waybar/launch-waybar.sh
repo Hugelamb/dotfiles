@@ -69,6 +69,7 @@ _toggle_module "group/quicklinks" "$HOME/.config/rice/settings/waybar_quicklinks
 _toggle_module "hyprland/window" "$HOME/.config/rice/settings/waybar_window.sh"
 _toggle_module "network" "$HOME/.config/rice/settings/waybar_network.sh"
 _toggle_module "tray" "$HOME/.config/rice/settings/waybar_systray.sh"
+_toggle_module "custom/brightness" "$HOME/.config/rice/settings/waybar_brightness.sh"
 
 
 # -----------------------------------------------------

@@ -29,7 +29,7 @@
     "tray",
     //"custom/notification",
     "network",
-    "custom/brightness",
+    //"custom/brightness",
     "battery",
     "custom/power"
   ]
