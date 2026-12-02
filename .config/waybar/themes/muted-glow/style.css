@@ -189,6 +189,18 @@ tooltip label {
 #battery.unknown {
 
 }
+
+#bluetooth.connected {
+  color: @good;
+}
+
+#bluetooth.on {
+  color: @ok;
+}
+
+#bluetooth.disabled {
+  color: @error;
+}
 /* bar specific overrides */
 
 /* ================================ */

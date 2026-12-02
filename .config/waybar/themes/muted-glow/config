@@ -30,6 +30,7 @@
     //"custom/notification",
     "network",
     //"custom/brightness",
+    "bluetooth",
     "battery",
     "custom/power"
   ]

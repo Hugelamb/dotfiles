@@ -27,8 +27,8 @@
     "wireplumber",
     "tray",
     "network",
-    //"clock",
     //"custom/brightness",
+    "bluetooth",
     "battery",
     "custom/power"
   ]
