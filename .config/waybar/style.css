@@ -27,24 +27,24 @@
 /* for whole status bar */
 window#waybar {
     background: rgba(172,172,172,255); /* = #00071a */
-    background: linear-gradient(45deg, #8c57ff 0%, #36f9f6 100%);
+    background: linear-gradient(45deg, #8c57ff 0%, #36f9f6 100%); /* #36f9f6 100% );*/ 
     color: #fff8e5;
-    border-radius: 19px;
-    border: 2px solid #202735;
-    margin: 0;
-    padding-left: 5px;
-    padding-right: 9px;
+    border-radius: 10px;
+    border: 1px solid #202735;
+    margin: -2px;
+    padding-left: 2px;
+    padding-right: 2px;
+    font-size: 13px;
     
 }
 window#waybar.hidden {
     opacity: 1;
 }
 .modules-left {
-    padding-left: 5px;    
+/*    padding-left: 5px;    */
     color: #fff8e5;
 }
 .modules-right {
-    padding-left: 5px;    
     color: #00071a;
 }
 #workspaces button,
@@ -101,11 +101,11 @@ window#waybar.hidden {
 }
 #workspaces button.visible {
     border: 2px solid #000000;
-    border-radius: 12px;
+    border-radius: 8px;
 } 
 #workspaces button.active {
     border: 2px solid #00071a;
-    border-radius: 12px;
+    border-radius: 8px;
 }
 /* ================================ */
 /*          CUSTOM MODULES          */
@@ -128,9 +128,9 @@ window#waybar.hidden {
     border-radius: 12px;
 }
 #custom-player {
-    color: #202735;
-    background: #dfd9ca;
-    border: 2px solid #202735;
+    color: #00071a;
+    background: rgba(0,0,0,0);
+    border: 1px solid #202735;
     border-radius: 21px;
     padding-left: 9px;
     padding-right: 9px;
